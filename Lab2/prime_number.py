@@ -1,4 +1,4 @@
-# checking whether entered number is prime or not
+# checking for Prime number
 
 n = int(input("Enter the number: "))
 
